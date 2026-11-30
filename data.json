@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:54:28+00:00",
+  "generated_at": "2026-11-30T18:12:47+00:00",
   "values": {
     "net_liq": 38.9,
     "rrp": 0.35,
@@ -31,7 +31,7 @@
     "move": "Yahoo ^MOVE"
   },
   "context": {
-    "vix": 26.8,
+    "vix": 23.81,
     "y10": 4.85
   },
   "tier_health": {
@@ -43,14 +43,14 @@
     "y10": 4.02
   },
   "liquidity": {
-    "stress": 7.2,
+    "stress": 6.8,
     "label": "紧张",
     "layers": {
       "repo": {
         "score": 10.0,
         "items": {
           "sofr_iorb": {
-            "value": 0.05,
+            "value": 0.08,
             "pt": 2
           },
           "rrp": {
@@ -73,10 +73,10 @@
         }
       },
       "intermediation": {
-        "score": 4.0,
+        "score": 3.0,
         "items": {
           "hy_oas": {
-            "value": 3.77,
+            "value": 3.68,
             "pt": 1
           },
           "nfci": {
@@ -84,8 +84,8 @@
             "pt": 0
           },
           "vix": {
-            "value": 26.8,
-            "pt": 2
+            "value": 23.81,
+            "pt": 1
           },
           "move": {
             "value": 95.0,
@@ -100,12 +100,12 @@
     },
     "confirmations": {
       "sofr_iorb_positive": {
-        "value": 0.05,
+        "value": 0.08,
         "triggered": true,
         "desc": "SOFR-IORB 连续转正 = Repo 真正变紧的第一确认"
       },
       "hy_widening": {
-        "value": 3.77,
+        "value": 3.68,
         "triggered": false,
         "desc": "HY 信用利差明显走阔 = 压力传到风险资产融资"
       },
@@ -115,7 +115,7 @@
         "desc": "NFCI 转正 = 金融条件由松转紧"
       },
       "vix_above20": {
-        "value": 26.8,
+        "value": 23.81,
         "triggered": true,
         "desc": "VIX 升破 20 = 波动率确认"
       }
@@ -123,13 +123,13 @@
     "extra": {
       "netliq_t": 5.83,
       "reserves_t": 2.96,
-      "hy_oas": 3.77,
-      "ig_oas": 0.99,
+      "hy_oas": 3.68,
+      "ig_oas": 0.97,
       "nfci": -0.444,
-      "sofr": 3.95,
+      "sofr": 3.98,
       "iorb": 3.9,
-      "sofr_iorb": 0.05,
-      "vix": 26.8,
+      "sofr_iorb": 0.08,
+      "vix": 23.81,
       "move": 95.0,
       "corr": -39.0
     }
@@ -849,9 +849,9 @@
     },
     {
       "date": "2026-11-30",
-      "stress": 7.2,
-      "sofr_iorb": 0.05,
-      "hy_oas": 3.77,
+      "stress": 6.8,
+      "sofr_iorb": 0.08,
+      "hy_oas": 3.68,
       "nfci": -0.444,
       "netliq_t": 5.83
     }
