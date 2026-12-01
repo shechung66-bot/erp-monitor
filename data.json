@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-30T18:12:47+00:00",
+  "generated_at": "2026-12-01T13:59:04+00:00",
   "values": {
-    "net_liq": 38.9,
-    "rrp": 0.35,
-    "realy": 2.73,
+    "net_liq": 39.1,
+    "rrp": 0.242,
+    "realy": 2.79,
     "bei": 2.15,
     "tp": 0.8888,
-    "slope": 24.0,
-    "corr": -39.0,
-    "move": 95.0
+    "slope": 25.0,
+    "corr": -42.0,
+    "move": 94.0
   },
   "lights": {
     "net_liq": "amber",
@@ -16,7 +16,7 @@
     "realy": "red",
     "bei": "green",
     "tp": "amber",
-    "slope": "green",
+    "slope": "amber",
     "corr": "green",
     "move": "amber"
   },
@@ -32,15 +32,15 @@
   },
   "context": {
     "vix": 23.81,
-    "y10": 4.85
+    "y10": 4.94
   },
   "tier_health": {
     "one": 33,
-    "two": 70
+    "two": 60
   },
   "implied": {
     "erp": 1.91,
-    "y10": 4.02
+    "y10": 4.16
   },
   "liquidity": {
     "stress": 6.8,
@@ -50,11 +50,11 @@
         "score": 10.0,
         "items": {
           "sofr_iorb": {
-            "value": 0.08,
+            "value": 0.13,
             "pt": 2
           },
           "rrp": {
-            "value": 0.35,
+            "value": 0.242,
             "pt": 2
           }
         }
@@ -67,7 +67,7 @@
             "pt": 2
           },
           "netliq": {
-            "value": 38.9,
+            "value": 39.1,
             "pt": 1
           }
         }
@@ -88,11 +88,11 @@
             "pt": 1
           },
           "move": {
-            "value": 95.0,
+            "value": 94.0,
             "pt": 1
           },
           "corr": {
-            "value": -39.0,
+            "value": -42.0,
             "pt": 0
           }
         }
@@ -100,7 +100,7 @@
     },
     "confirmations": {
       "sofr_iorb_positive": {
-        "value": 0.08,
+        "value": 0.13,
         "triggered": true,
         "desc": "SOFR-IORB 连续转正 = Repo 真正变紧的第一确认"
       },
@@ -126,23 +126,15 @@
       "hy_oas": 3.68,
       "ig_oas": 0.97,
       "nfci": -0.444,
-      "sofr": 3.98,
+      "sofr": 4.03,
       "iorb": 3.9,
-      "sofr_iorb": 0.08,
+      "sofr_iorb": 0.13,
       "vix": 23.81,
-      "move": 95.0,
-      "corr": -39.0
+      "move": 94.0,
+      "corr": -42.0
     }
   },
   "history": [
-    {
-      "date": "2026-09-02",
-      "stress": 5.7,
-      "sofr_iorb": 0.01,
-      "hy_oas": 2.65,
-      "nfci": -0.558,
-      "netliq_t": 5.78
-    },
     {
       "date": "2026-09-03",
       "stress": 5.7,
@@ -851,6 +843,14 @@
       "date": "2026-11-30",
       "stress": 6.8,
       "sofr_iorb": 0.08,
+      "hy_oas": 3.68,
+      "nfci": -0.444,
+      "netliq_t": 5.83
+    },
+    {
+      "date": "2026-12-01",
+      "stress": 6.8,
+      "sofr_iorb": 0.13,
       "hy_oas": 3.68,
       "nfci": -0.444,
       "netliq_t": 5.83
