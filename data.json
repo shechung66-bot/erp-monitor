@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-03T19:16:04+00:00",
+  "generated_at": "2026-12-04T12:43:58+00:00",
   "values": {
-    "net_liq": 38.5,
+    "net_liq": -69.9,
     "rrp": 0.94,
-    "realy": 2.88,
-    "bei": 2.16,
+    "realy": 2.91,
+    "bei": 2.13,
     "tp": 0.8733,
-    "slope": 22.0,
+    "slope": 21.0,
     "corr": -45.0,
-    "move": 92.0
+    "move": 93.0
   },
   "lights": {
-    "net_liq": "amber",
+    "net_liq": "red",
     "rrp": "red",
     "realy": "red",
     "bei": "green",
@@ -32,14 +32,14 @@
   },
   "context": {
     "vix": 18.38,
-    "y10": 5.06
+    "y10": 5.07
   },
   "tier_health": {
-    "one": 33,
+    "one": 17,
     "two": 70
   },
   "implied": {
-    "erp": 1.91,
+    "erp": 2.34,
     "y10": 4.02
   },
   "liquidity": {
@@ -63,11 +63,11 @@
         "score": 7.5,
         "items": {
           "reserves": {
-            "value": 2.96,
+            "value": 2.91,
             "pt": 2
           },
           "netliq": {
-            "value": 38.5,
+            "value": -69.9,
             "pt": 1
           }
         }
@@ -88,7 +88,7 @@
             "pt": 1
           },
           "move": {
-            "value": 92.0,
+            "value": 93.0,
             "pt": 1
           },
           "corr": {
@@ -121,8 +121,8 @@
       }
     },
     "extra": {
-      "netliq_t": 5.83,
-      "reserves_t": 2.96,
+      "netliq_t": 5.77,
+      "reserves_t": 2.91,
       "hy_oas": 3.48,
       "ig_oas": 0.94,
       "nfci": -0.407,
@@ -130,19 +130,11 @@
       "iorb": 3.9,
       "sofr_iorb": 0.09,
       "vix": 18.38,
-      "move": 92.0,
+      "move": 93.0,
       "corr": -45.0
     }
   },
   "history": [
-    {
-      "date": "2026-09-05",
-      "stress": 5.7,
-      "sofr_iorb": 0.01,
-      "hy_oas": 2.65,
-      "nfci": -0.558,
-      "netliq_t": 5.77
-    },
     {
       "date": "2026-09-06",
       "stress": 5.7,
@@ -854,6 +846,14 @@
       "hy_oas": 3.48,
       "nfci": -0.407,
       "netliq_t": 5.83
+    },
+    {
+      "date": "2026-12-04",
+      "stress": 6.5,
+      "sofr_iorb": 0.09,
+      "hy_oas": 3.48,
+      "nfci": -0.407,
+      "netliq_t": 5.77
     }
   ],
   "sentiment": {
