@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T09:19:34+00:00",
+  "generated_at": "2026-12-10T02:16:41+00:00",
   "values": {
-    "net_liq": -69.8,
-    "rrp": 0.481,
-    "realy": 2.89,
-    "bei": 2.13,
-    "tp": 0.8733,
-    "slope": 22.0,
-    "corr": -47.0,
-    "move": 94.0
+    "net_liq": -69.5,
+    "rrp": 0.281,
+    "realy": 2.88,
+    "bei": 2.11,
+    "tp": 0.9048,
+    "slope": 18.0,
+    "corr": -48.0,
+    "move": 89.0
   },
   "lights": {
     "net_liq": "red",
@@ -18,7 +18,7 @@
     "tp": "amber",
     "slope": "green",
     "corr": "green",
-    "move": "amber"
+    "move": "green"
   },
   "sources": {
     "net_liq": "FRED WALCL-TGA-RRP",
@@ -31,30 +31,30 @@
     "move": "Yahoo ^MOVE"
   },
   "context": {
-    "vix": 23.26,
+    "vix": 21.83,
     "y10": 5.01
   },
   "tier_health": {
-    "one": 17,
+    "one": 33,
     "two": 70
   },
   "implied": {
-    "erp": 2.34,
+    "erp": 1.91,
     "y10": 4.02
   },
   "liquidity": {
-    "stress": 6.0,
-    "label": "紧张",
+    "stress": 4.8,
+    "label": "偏紧 / 警戒",
     "layers": {
       "repo": {
-        "score": 7.5,
+        "score": 5.0,
         "items": {
           "sofr_iorb": {
-            "value": 0.01,
-            "pt": 1
+            "value": -0.24,
+            "pt": 0
           },
           "rrp": {
-            "value": 0.481,
+            "value": 0.281,
             "pt": 2
           }
         }
@@ -67,32 +67,32 @@
             "pt": 2
           },
           "netliq": {
-            "value": -69.8,
+            "value": -69.5,
             "pt": 1
           }
         }
       },
       "intermediation": {
-        "score": 3.0,
+        "score": 2.0,
         "items": {
           "hy_oas": {
-            "value": 3.63,
+            "value": 3.6,
             "pt": 1
           },
           "nfci": {
-            "value": -0.407,
+            "value": -0.422,
             "pt": 0
           },
           "vix": {
-            "value": 23.26,
+            "value": 21.83,
             "pt": 1
           },
           "move": {
-            "value": 94.0,
-            "pt": 1
+            "value": 89.0,
+            "pt": 0
           },
           "corr": {
-            "value": -47.0,
+            "value": -48.0,
             "pt": 0
           }
         }
@@ -100,22 +100,22 @@
     },
     "confirmations": {
       "sofr_iorb_positive": {
-        "value": 0.01,
-        "triggered": true,
+        "value": -0.24,
+        "triggered": false,
         "desc": "SOFR-IORB 连续转正 = Repo 真正变紧的第一确认"
       },
       "hy_widening": {
-        "value": 3.63,
+        "value": 3.6,
         "triggered": false,
         "desc": "HY 信用利差明显走阔 = 压力传到风险资产融资"
       },
       "nfci_positive": {
-        "value": -0.407,
+        "value": -0.422,
         "triggered": false,
         "desc": "NFCI 转正 = 金融条件由松转紧"
       },
       "vix_above20": {
-        "value": 23.26,
+        "value": 21.83,
         "triggered": true,
         "desc": "VIX 升破 20 = 波动率确认"
       }
@@ -123,26 +123,18 @@
     "extra": {
       "netliq_t": 5.77,
       "reserves_t": 2.91,
-      "hy_oas": 3.63,
-      "ig_oas": 0.96,
-      "nfci": -0.407,
+      "hy_oas": 3.6,
+      "ig_oas": 0.95,
+      "nfci": -0.422,
       "sofr": 3.91,
-      "iorb": 3.9,
-      "sofr_iorb": 0.01,
-      "vix": 23.26,
-      "move": 94.0,
-      "corr": -47.0
+      "iorb": 4.15,
+      "sofr_iorb": -0.24,
+      "vix": 21.83,
+      "move": 89.0,
+      "corr": -48.0
     }
   },
   "history": [
-    {
-      "date": "2026-09-11",
-      "stress": 4.0,
-      "sofr_iorb": -0.03,
-      "hy_oas": 2.7,
-      "nfci": -0.564,
-      "netliq_t": 5.85
-    },
     {
       "date": "2026-09-12",
       "stress": 4.0,
@@ -853,6 +845,14 @@
       "sofr_iorb": 0.01,
       "hy_oas": 3.63,
       "nfci": -0.407,
+      "netliq_t": 5.77
+    },
+    {
+      "date": "2026-12-10",
+      "stress": 4.8,
+      "sofr_iorb": -0.24,
+      "hy_oas": 3.6,
+      "nfci": -0.422,
       "netliq_t": 5.77
     }
   ],
