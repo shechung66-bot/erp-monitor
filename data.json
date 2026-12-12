@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T13:26:19+00:00",
+  "generated_at": "2026-12-12T09:06:39+00:00",
   "values": {
-    "net_liq": 48.3,
-    "rrp": 2.645,
-    "realy": 2.81,
-    "bei": 2.13,
+    "net_liq": 50.6,
+    "rrp": 0.376,
+    "realy": 2.8,
+    "bei": 2.09,
     "tp": 0.9048,
-    "slope": 14.0,
-    "corr": -46.0,
-    "move": 86.0
+    "slope": 15.0,
+    "corr": -43.0,
+    "move": 88.0
   },
   "lights": {
     "net_liq": "amber",
@@ -31,8 +31,8 @@
     "move": "Yahoo ^MOVE"
   },
   "context": {
-    "vix": 20.73,
-    "y10": 4.92
+    "vix": 26.23,
+    "y10": 4.93
   },
   "tier_health": {
     "one": 50,
@@ -43,7 +43,7 @@
     "y10": 4.02
   },
   "liquidity": {
-    "stress": 5.7,
+    "stress": 5.2,
     "label": "偏紧 / 警戒",
     "layers": {
       "repo": {
@@ -54,29 +54,29 @@
             "pt": 1
           },
           "rrp": {
-            "value": 2.645,
+            "value": 0.376,
             "pt": 2
           }
         }
       },
       "balance": {
-        "score": 7.5,
+        "score": 5.0,
         "items": {
           "reserves": {
             "value": 2.99,
             "pt": 2
           },
           "netliq": {
-            "value": 48.3,
-            "pt": 1
+            "value": 50.6,
+            "pt": 0
           }
         }
       },
       "intermediation": {
-        "score": 2.0,
+        "score": 3.0,
         "items": {
           "hy_oas": {
-            "value": 3.65,
+            "value": 3.76,
             "pt": 1
           },
           "nfci": {
@@ -84,15 +84,15 @@
             "pt": 0
           },
           "vix": {
-            "value": 20.73,
-            "pt": 1
+            "value": 26.23,
+            "pt": 2
           },
           "move": {
-            "value": 86.0,
+            "value": 88.0,
             "pt": 0
           },
           "corr": {
-            "value": -46.0,
+            "value": -43.0,
             "pt": 0
           }
         }
@@ -105,7 +105,7 @@
         "desc": "SOFR-IORB 连续转正 = Repo 真正变紧的第一确认"
       },
       "hy_widening": {
-        "value": 3.65,
+        "value": 3.76,
         "triggered": false,
         "desc": "HY 信用利差明显走阔 = 压力传到风险资产融资"
       },
@@ -115,34 +115,26 @@
         "desc": "NFCI 转正 = 金融条件由松转紧"
       },
       "vix_above20": {
-        "value": 20.73,
+        "value": 26.23,
         "triggered": true,
         "desc": "VIX 升破 20 = 波动率确认"
       }
     },
     "extra": {
-      "netliq_t": 5.87,
+      "netliq_t": 5.88,
       "reserves_t": 2.99,
-      "hy_oas": 3.65,
-      "ig_oas": 0.95,
+      "hy_oas": 3.76,
+      "ig_oas": 0.97,
       "nfci": -0.422,
       "sofr": 4.15,
       "iorb": 4.15,
       "sofr_iorb": 0.0,
-      "vix": 20.73,
-      "move": 86.0,
-      "corr": -46.0
+      "vix": 26.23,
+      "move": 88.0,
+      "corr": -43.0
     }
   },
   "history": [
-    {
-      "date": "2026-09-13",
-      "stress": 4.0,
-      "sofr_iorb": -0.03,
-      "hy_oas": 2.7,
-      "nfci": -0.564,
-      "netliq_t": 5.85
-    },
     {
       "date": "2026-09-14",
       "stress": 4.0,
@@ -854,6 +846,14 @@
       "hy_oas": 3.65,
       "nfci": -0.422,
       "netliq_t": 5.87
+    },
+    {
+      "date": "2026-12-12",
+      "stress": 5.2,
+      "sofr_iorb": 0.0,
+      "hy_oas": 3.76,
+      "nfci": -0.422,
+      "netliq_t": 5.88
     }
   ],
   "sentiment": {
