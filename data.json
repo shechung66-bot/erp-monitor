@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T20:43:36+00:00",
+  "generated_at": "2026-12-17T04:29:17+00:00",
   "values": {
     "net_liq": 41.2,
     "rrp": 9.871,
-    "realy": 2.78,
-    "bei": 2.07,
+    "realy": 2.77,
+    "bei": 2.09,
     "tp": 0.8474,
-    "slope": 14.0,
-    "corr": -43.0,
+    "slope": 17.0,
+    "corr": -42.0,
     "move": 87.0
   },
   "lights": {
@@ -32,7 +32,7 @@
   },
   "context": {
     "vix": 25.4,
-    "y10": 4.86
+    "y10": 4.84
   },
   "tier_health": {
     "one": 50,
@@ -92,7 +92,7 @@
             "pt": 0
           },
           "corr": {
-            "value": -43.0,
+            "value": -42.0,
             "pt": 0
           }
         }
@@ -131,18 +131,10 @@
       "sofr_iorb": 0.05,
       "vix": 25.4,
       "move": 87.0,
-      "corr": -43.0
+      "corr": -42.0
     }
   },
   "history": [
-    {
-      "date": "2026-09-18",
-      "stress": 3.2,
-      "sofr_iorb": -0.05,
-      "hy_oas": 2.7,
-      "nfci": -0.56,
-      "netliq_t": 5.87
-    },
     {
       "date": "2026-09-19",
       "stress": 3.2,
@@ -849,6 +841,14 @@
     },
     {
       "date": "2026-12-16",
+      "stress": 6.8,
+      "sofr_iorb": 0.05,
+      "hy_oas": 3.91,
+      "nfci": -0.433,
+      "netliq_t": 5.87
+    },
+    {
+      "date": "2026-12-17",
       "stress": 6.8,
       "sofr_iorb": 0.05,
       "hy_oas": 3.91,
