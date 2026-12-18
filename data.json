@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T17:19:15+00:00",
+  "generated_at": "2026-12-18T21:31:29+00:00",
   "values": {
-    "net_liq": 50.8,
-    "rrp": 19.502,
-    "realy": 2.81,
+    "net_liq": 69.9,
+    "rrp": 0.468,
+    "realy": 2.86,
     "bei": 2.13,
     "tp": 0.8474,
-    "slope": 19.0,
-    "corr": -44.0,
-    "move": 88.0
+    "slope": 18.0,
+    "corr": -48.0,
+    "move": 87.0
   },
   "lights": {
-    "net_liq": "amber",
+    "net_liq": "green",
     "rrp": "red",
     "realy": "red",
     "bei": "green",
@@ -32,14 +32,14 @@
   },
   "context": {
     "vix": 20.38,
-    "y10": 4.9
+    "y10": 4.99
   },
   "tier_health": {
-    "one": 50,
+    "one": 67,
     "two": 70
   },
   "implied": {
-    "erp": 1.45,
+    "erp": 0.99,
     "y10": 4.02
   },
   "liquidity": {
@@ -54,7 +54,7 @@
             "pt": 1
           },
           "rrp": {
-            "value": 19.502,
+            "value": 0.468,
             "pt": 2
           }
         }
@@ -67,7 +67,7 @@
             "pt": 1
           },
           "netliq": {
-            "value": 50.8,
+            "value": 69.9,
             "pt": 0
           }
         }
@@ -88,11 +88,11 @@
             "pt": 1
           },
           "move": {
-            "value": 88.0,
+            "value": 87.0,
             "pt": 0
           },
           "corr": {
-            "value": -44.0,
+            "value": -48.0,
             "pt": 0
           }
         }
@@ -121,7 +121,7 @@
       }
     },
     "extra": {
-      "netliq_t": 5.88,
+      "netliq_t": 5.9,
       "reserves_t": 3.0,
       "hy_oas": 3.71,
       "ig_oas": 0.99,
@@ -130,8 +130,8 @@
       "iorb": 4.15,
       "sofr_iorb": 0.02,
       "vix": 20.38,
-      "move": 88.0,
-      "corr": -44.0
+      "move": 87.0,
+      "corr": -48.0
     }
   },
   "history": [
@@ -853,7 +853,7 @@
       "sofr_iorb": 0.02,
       "hy_oas": 3.71,
       "nfci": -0.433,
-      "netliq_t": 5.88
+      "netliq_t": 5.9
     }
   ],
   "sentiment": {
