@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T14:04:57+00:00",
+  "generated_at": "2026-12-21T23:59:13+00:00",
   "values": {
-    "net_liq": 69.9,
-    "rrp": 0.468,
-    "realy": 2.86,
-    "bei": 2.14,
+    "net_liq": 70.1,
+    "rrp": 0.296,
+    "realy": 2.84,
+    "bei": 2.15,
     "tp": 0.8474,
-    "slope": 18.0,
-    "corr": -48.0,
+    "slope": 17.0,
+    "corr": -51.0,
     "move": 87.0
   },
   "lights": {
@@ -31,8 +31,8 @@
     "move": "Yahoo ^MOVE"
   },
   "context": {
-    "vix": 20.38,
-    "y10": 4.99
+    "vix": 17.39,
+    "y10": 4.98
   },
   "tier_health": {
     "one": 67,
@@ -43,7 +43,7 @@
     "y10": 4.02
   },
   "liquidity": {
-    "stress": 4.0,
+    "stress": 3.7,
     "label": "偏紧 / 警戒",
     "layers": {
       "repo": {
@@ -54,7 +54,7 @@
             "pt": 1
           },
           "rrp": {
-            "value": 0.468,
+            "value": 0.296,
             "pt": 2
           }
         }
@@ -67,16 +67,16 @@
             "pt": 1
           },
           "netliq": {
-            "value": 69.9,
+            "value": 70.1,
             "pt": 0
           }
         }
       },
       "intermediation": {
-        "score": 2.0,
+        "score": 1.0,
         "items": {
           "hy_oas": {
-            "value": 3.71,
+            "value": 3.65,
             "pt": 1
           },
           "nfci": {
@@ -84,15 +84,15 @@
             "pt": 0
           },
           "vix": {
-            "value": 20.38,
-            "pt": 1
+            "value": 17.39,
+            "pt": 0
           },
           "move": {
             "value": 87.0,
             "pt": 0
           },
           "corr": {
-            "value": -48.0,
+            "value": -51.0,
             "pt": 0
           }
         }
@@ -105,7 +105,7 @@
         "desc": "SOFR-IORB 连续转正 = Repo 真正变紧的第一确认"
       },
       "hy_widening": {
-        "value": 3.71,
+        "value": 3.65,
         "triggered": false,
         "desc": "HY 信用利差明显走阔 = 压力传到风险资产融资"
       },
@@ -115,23 +115,23 @@
         "desc": "NFCI 转正 = 金融条件由松转紧"
       },
       "vix_above20": {
-        "value": 20.38,
-        "triggered": true,
+        "value": 17.39,
+        "triggered": false,
         "desc": "VIX 升破 20 = 波动率确认"
       }
     },
     "extra": {
       "netliq_t": 5.9,
       "reserves_t": 3.0,
-      "hy_oas": 3.71,
-      "ig_oas": 0.99,
+      "hy_oas": 3.65,
+      "ig_oas": 0.97,
       "nfci": -0.433,
       "sofr": 4.18,
       "iorb": 4.15,
       "sofr_iorb": 0.03,
-      "vix": 20.38,
+      "vix": 17.39,
       "move": 87.0,
-      "corr": -48.0
+      "corr": -51.0
     }
   },
   "history": [
@@ -849,9 +849,9 @@
     },
     {
       "date": "2026-12-21",
-      "stress": 4.0,
+      "stress": 3.7,
       "sofr_iorb": 0.03,
-      "hy_oas": 3.71,
+      "hy_oas": 3.65,
       "nfci": -0.433,
       "netliq_t": 5.9
     }
