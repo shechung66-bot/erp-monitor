@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:19:18+00:00",
+  "generated_at": "2026-12-22T18:41:04+00:00",
   "values": {
     "net_liq": 70.1,
     "rrp": 0.296,
@@ -31,7 +31,7 @@
     "move": "Yahoo ^MOVE"
   },
   "context": {
-    "vix": 17.39,
+    "vix": 17.0,
     "y10": 4.98
   },
   "tier_health": {
@@ -50,7 +50,7 @@
         "score": 7.5,
         "items": {
           "sofr_iorb": {
-            "value": 0.03,
+            "value": 0.02,
             "pt": 1
           },
           "rrp": {
@@ -76,7 +76,7 @@
         "score": 1.0,
         "items": {
           "hy_oas": {
-            "value": 3.65,
+            "value": 3.57,
             "pt": 1
           },
           "nfci": {
@@ -84,7 +84,7 @@
             "pt": 0
           },
           "vix": {
-            "value": 17.39,
+            "value": 17.0,
             "pt": 0
           },
           "move": {
@@ -100,12 +100,12 @@
     },
     "confirmations": {
       "sofr_iorb_positive": {
-        "value": 0.03,
+        "value": 0.02,
         "triggered": true,
         "desc": "SOFR-IORB 连续转正 = Repo 真正变紧的第一确认"
       },
       "hy_widening": {
-        "value": 3.65,
+        "value": 3.57,
         "triggered": false,
         "desc": "HY 信用利差明显走阔 = 压力传到风险资产融资"
       },
@@ -115,7 +115,7 @@
         "desc": "NFCI 转正 = 金融条件由松转紧"
       },
       "vix_above20": {
-        "value": 17.39,
+        "value": 17.0,
         "triggered": false,
         "desc": "VIX 升破 20 = 波动率确认"
       }
@@ -123,13 +123,13 @@
     "extra": {
       "netliq_t": 5.9,
       "reserves_t": 3.0,
-      "hy_oas": 3.65,
-      "ig_oas": 0.97,
+      "hy_oas": 3.57,
+      "ig_oas": 0.96,
       "nfci": -0.433,
-      "sofr": 4.18,
+      "sofr": 4.17,
       "iorb": 4.15,
-      "sofr_iorb": 0.03,
-      "vix": 17.39,
+      "sofr_iorb": 0.02,
+      "vix": 17.0,
       "move": 87.0,
       "corr": -51.0
     }
@@ -850,8 +850,8 @@
     {
       "date": "2026-12-22",
       "stress": 3.7,
-      "sofr_iorb": 0.03,
-      "hy_oas": 3.65,
+      "sofr_iorb": 0.02,
+      "hy_oas": 3.57,
       "nfci": -0.433,
       "netliq_t": 5.9
     }
