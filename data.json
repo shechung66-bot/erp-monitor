@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:45:51+00:00",
+  "generated_at": "2026-12-30T13:35:37+00:00",
   "values": {
     "net_liq": 82.1,
     "rrp": 0.725,
@@ -50,7 +50,7 @@
         "score": 10.0,
         "items": {
           "sofr_iorb": {
-            "value": 0.07,
+            "value": 0.06,
             "pt": 2
           },
           "rrp": {
@@ -100,7 +100,7 @@
     },
     "confirmations": {
       "sofr_iorb_positive": {
-        "value": 0.07,
+        "value": 0.06,
         "triggered": true,
         "desc": "SOFR-IORB 连续转正 = Repo 真正变紧的第一确认"
       },
@@ -126,9 +126,9 @@
       "hy_oas": 3.52,
       "ig_oas": 0.96,
       "nfci": -0.438,
-      "sofr": 4.22,
+      "sofr": 4.21,
       "iorb": 4.15,
-      "sofr_iorb": 0.07,
+      "sofr_iorb": 0.06,
       "vix": 15.43,
       "move": 89.0,
       "corr": -53.0
@@ -850,7 +850,7 @@
     {
       "date": "2026-12-30",
       "stress": 5.3,
-      "sofr_iorb": 0.07,
+      "sofr_iorb": 0.06,
       "hy_oas": 3.52,
       "nfci": -0.438,
       "netliq_t": 5.86
