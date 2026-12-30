@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T13:35:37+00:00",
+  "generated_at": "2026-12-30T23:43:09+00:00",
   "values": {
-    "net_liq": 82.1,
-    "rrp": 0.725,
-    "realy": 2.87,
-    "bei": 2.18,
+    "net_liq": 82.6,
+    "rrp": 0.6,
+    "realy": 2.89,
+    "bei": 2.16,
     "tp": 0.8966,
-    "slope": 19.0,
-    "corr": -53.0,
+    "slope": 22.0,
+    "corr": -54.0,
     "move": 89.0
   },
   "lights": {
@@ -31,8 +31,8 @@
     "move": "Yahoo ^MOVE"
   },
   "context": {
-    "vix": 15.43,
-    "y10": 5.04
+    "vix": 15.55,
+    "y10": 5.07
   },
   "tier_health": {
     "one": 67,
@@ -54,7 +54,7 @@
             "pt": 2
           },
           "rrp": {
-            "value": 0.725,
+            "value": 0.6,
             "pt": 2
           }
         }
@@ -67,7 +67,7 @@
             "pt": 2
           },
           "netliq": {
-            "value": 82.1,
+            "value": 82.6,
             "pt": 0
           }
         }
@@ -76,15 +76,15 @@
         "score": 1.0,
         "items": {
           "hy_oas": {
-            "value": 3.52,
+            "value": 3.51,
             "pt": 1
           },
           "nfci": {
-            "value": -0.438,
+            "value": -0.458,
             "pt": 0
           },
           "vix": {
-            "value": 15.43,
+            "value": 15.55,
             "pt": 0
           },
           "move": {
@@ -92,7 +92,7 @@
             "pt": 0
           },
           "corr": {
-            "value": -53.0,
+            "value": -54.0,
             "pt": 0
           }
         }
@@ -105,17 +105,17 @@
         "desc": "SOFR-IORB 连续转正 = Repo 真正变紧的第一确认"
       },
       "hy_widening": {
-        "value": 3.52,
+        "value": 3.51,
         "triggered": false,
         "desc": "HY 信用利差明显走阔 = 压力传到风险资产融资"
       },
       "nfci_positive": {
-        "value": -0.438,
+        "value": -0.458,
         "triggered": false,
         "desc": "NFCI 转正 = 金融条件由松转紧"
       },
       "vix_above20": {
-        "value": 15.43,
+        "value": 15.55,
         "triggered": false,
         "desc": "VIX 升破 20 = 波动率确认"
       }
@@ -123,15 +123,15 @@
     "extra": {
       "netliq_t": 5.86,
       "reserves_t": 2.95,
-      "hy_oas": 3.52,
+      "hy_oas": 3.51,
       "ig_oas": 0.96,
-      "nfci": -0.438,
+      "nfci": -0.458,
       "sofr": 4.21,
       "iorb": 4.15,
       "sofr_iorb": 0.06,
-      "vix": 15.43,
+      "vix": 15.55,
       "move": 89.0,
-      "corr": -53.0
+      "corr": -54.0
     }
   },
   "history": [
@@ -851,8 +851,8 @@
       "date": "2026-12-30",
       "stress": 5.3,
       "sofr_iorb": 0.06,
-      "hy_oas": 3.52,
-      "nfci": -0.438,
+      "hy_oas": 3.51,
+      "nfci": -0.458,
       "netliq_t": 5.86
     }
   ],
